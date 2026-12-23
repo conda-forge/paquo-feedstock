@@ -1,13 +1,13 @@
 {% set name = "paquo" %}
-{% set version = "0.9.0" %}
+{% set version = "0.9.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/paquo-{{ version }}.tar.gz
-  sha256: 8d7078b560fb33fe91fd438763dc47fb95f4a91379dafacaf89e86754691b561
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/paquo-{{ version }}.tar.gz
+  sha256: f31312a0c5aa165728b01b37b0ee6227232d34cdfc91075b6b9ae1c8679f3846
 
 build:
   noarch: python
