@@ -14,7 +14,7 @@ build:
   entry_points:
     - paquo = paquo.__main__:main
   script: {{ PYTHON }} -m pip install . -vv
-  number: 0
+  number: 1
 
 requirements:
   host:
@@ -23,12 +23,12 @@ requirements:
     - setuptools
     - setuptools-scm
   run:
-    - dynaconf >=3,!=3.1.0
-    - jpype1 >=1.0.1,!=1.5.1
-    - packaging
+    - dynaconf >=3.2.10
+    - jpype1 >=1.5.2
+    - numpy >=2.1
+    - packaging >=24.2
     - python >={{ python_min }}
-    - shapely
-    - typing-extensions >=4.0
+    - shapely >=2.1
 
 test:
   imports:
