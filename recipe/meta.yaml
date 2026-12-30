@@ -1,5 +1,5 @@
 {% set name = "paquo" %}
-{% set version = "0.9.1" %}
+{% set version = "0.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/paquo-{{ version }}.tar.gz
-  sha256: f31312a0c5aa165728b01b37b0ee6227232d34cdfc91075b6b9ae1c8679f3846
+  sha256: fe9b8a4efe208a3a90fc4472255fb645b3eb0d52a0c6d177aab146e80e8a1942
 
 build:
   noarch: python
